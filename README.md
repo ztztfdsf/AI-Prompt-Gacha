@@ -30,3 +30,9 @@ React 18 + TailwindCSS + Lucide Icons，纯前端单文件应用，无需后端�
 直接下载 HTML 文件用浏览器打开即可使用，配置 API Key 后开始抽卡！
 
 原项目：逐辰十七 | 二改版：渊//愿
+
+
+一般情况下更新在
+https://discord.gg/JuuEWCwq5
+https://discord.com/channels/1349298998988771359/1383468920635261018
+这里   或者解构原点群  不过这就需要你大海捞针了
